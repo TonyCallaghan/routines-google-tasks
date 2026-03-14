@@ -1,0 +1,18 @@
+{
+  "tasklist_name": "My Tasks",
+  "anchor_title": "*** ROUTINE ***",
+  "tasks": [
+    {
+      "title": "Morning",
+      "subtasks": [
+        "To",
+      ]
+    },
+    {
+      "title": "Evening",
+      "subtasks": [
+        "Do",
+      ]
+    }
+  ]
+}
